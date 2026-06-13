@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Home Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button class="theme-btn" onclick="toggleTheme()">
+    🌙
+</button>
+
+<h1>🏠 Smart Home Dashboard</h1>
+
+
+<div class="dashboard">
+
+    <!-- Light Control -->
+    <div class="card">
+        <h2>💡 Smart Light</h2>
+
+        <div class="bulb" id="bulb">
+            💡
+        </div>
+
+        <button onclick="toggleLight()">
+            ON / OFF
+        </button>
+    </div>
+
+
+    <!-- Temperature -->
+    <div class="card">
+
+        <h2>🌡️ Temperature</h2>
+
+        <h3>
+            <span id="temp">
+                22
+            </span> °C
+        </h3>
+
+        <input 
+        type="range"
+        min="10"
+        max="35"
+        value="22"
+        oninput="changeTemp(this.value)">
+
+    </div>
+
+
+    <!-- Door Lock -->
+
+    <div class="card">
+
+        <h2>🔒 Smart Door</h2>
+
+        <div id="lock">
+            🔒 Locked
+        </div>
+
+
+        <button onclick="toggleLock()">
+            Lock / Unlock
+        </button>
+
+    </div>
+
+
+
+    <!-- Camera -->
+
+    <div class="card">
+
+        <h2>📹 Security Camera</h2>
+
+        <div class="camera">
+
+            <div class="dot"></div>
+
+            LIVE VIEW
+
+        </div>
+
+        <p>
+            Monitoring your home
+        </p>
+
+    </div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
